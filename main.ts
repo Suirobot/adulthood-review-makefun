@@ -12,9 +12,9 @@ const OUT = "/output/entry.txt";
 // The review, beat by beat: the star rating first, then the
 // missing manual and returns, then what the yearly renewal adds.
 const PARTS = [
-  "One star: no manual, no returns,",
-  "and every year it renews itself with more bills, worse sleep,",
-  "and a back that hurts for no reason.",
+  "One star: no manual, no returns, renews yearly,",
+  "and every update adds rent, back pain,",
+  "and 2am googling whether this mole is serious.",
 ];
 const LINE = PARTS.join(" ");
 
